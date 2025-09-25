@@ -22,22 +22,22 @@ Download [Div2K dataset](https://data.vision.ee.ethz.ch/cvl/DIV2K/). If you want
 
 Train:
 - from scratch
-`python main.py --train --fromscratch --scale <scale> --traindir /path-to-train-images/`
+`./runner.sh --train --fromscratch --scale <scale> --traindir /path-to-train-images/`
 
 - resume/load previous
-`python main.py --train --scale <scale> --traindir /path-to-train-images/`
+`./runner.sh --train --scale <scale> --traindir /path-to-train-images/`
 
 Test (compares edsr with bicubic with PSNR metric):
-`python main.py --test --scale <scale> --image /path-to-image/`
+`./runner.sh --test --scale <scale> --image /path-to-image/`
 
 Upscale (with edsr):
-`python main.py --upscale --scale <scale> --image /path-to-image/`
+`./runner.sh --upscale --scale <scale> --image /path-to-image/`
 
 Export to .pb
-`python main.py --export --scale <scale>`
+`./runner.sh --export --scale <scale>`
 
 Extra arguments (Nr of resblocks, filters, batch, lr etc.)
-`python main.py --help`
+`./runner.sh --help`
 
 ## Example
 (1) Original picture\
